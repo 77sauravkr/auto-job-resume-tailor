@@ -24,7 +24,7 @@ h2 { font-size: 18px; line-height: 1.25; margin: 12px 0 6px; }
 .linkish.center { display: block; margin: 14px auto 6px; }
 .form-head { display: flex; justify-content: space-between; margin-bottom: 8px; }
 label { display: block; font-size: 12px; font-weight: 600; color: #444; margin-bottom: 10px; }
-input, textarea { display: block; width: 100%; margin-top: 4px; font: inherit; padding: 8px 10px; border: 1px solid #d7dcd9; border-radius: 6px; background: #fafbfa; }
+input:not([type=radio]):not([type=checkbox]), textarea { display: block; width: 100%; margin-top: 4px; font: inherit; padding: 8px 10px; border: 1px solid #d7dcd9; border-radius: 6px; background: #fafbfa; }
 textarea { resize: vertical; }
 .row { width: 100%; display: flex; align-items: center; gap: 10px; text-align: left; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; }
 .row > span:nth-child(2) { flex: 1; font-weight: 500; }
