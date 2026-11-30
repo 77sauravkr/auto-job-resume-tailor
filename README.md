@@ -11,6 +11,8 @@ A Chrome extension for job applications. Add your resume once, then:
 
 No build step, no server, no sign-up.
 
+**Website:** https://77sauravkr.github.io/auto-job-resume-tailor/
+
 ## Demo
 ![Demo: match score, tailoring, 1-page resume and autofill](docs/demo.gif)
 
