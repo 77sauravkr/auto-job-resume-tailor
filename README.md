@@ -11,6 +11,25 @@ A Chrome extension for job applications. Add your resume once, then:
 
 No build step, no server, no sign-up.
 
+## Demo
+![Demo: match score, tailoring, 1-page resume and autofill](docs/demo.gif)
+
+[Watch as MP4](docs/demo.mp4). All data shown is made-up sample data.
+
+## Screenshots
+| Match score | After tailoring |
+|---|---|
+| <img src="docs/screenshots/match.png" width="360" alt="Match score and keyword gaps"> | <img src="docs/screenshots/tailored.png" width="360" alt="Score after tailoring"> |
+
+**1-page tailored resume**
+![Tailored resume](docs/screenshots/resume.png)
+
+**Autofill**
+![Filled application form](docs/screenshots/autofill.png)
+
+**Your details**
+![Profile editor](docs/screenshots/editor.png)
+
 ## Install
 1. Download the ZIP from the Releases page and unzip it (or clone this repository).
 2. Open `chrome://extensions` and turn on **Developer mode** (top right).
